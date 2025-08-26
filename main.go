@@ -6,11 +6,6 @@ import (
 	"sync"
 )
 
-type Headers struct {
-	Key   string
-	Value string
-}
-
 func main() {
 	var wg sync.WaitGroup
 	url := ""
